@@ -1,0 +1,106 @@
+import { Location } from '../types';
+
+export const DEFAULT_LOCATIONS: Location[] = [
+  {
+    id: 'loc-home',
+    name: 'Home',
+    type: 'home',
+    aqi: 45,
+    address: 'Residential Area',
+    isCustom: false,
+  },
+  {
+    id: 'loc-office-downtown',
+    name: 'Office - Downtown',
+    type: 'office',
+    aqi: 140,
+    address: 'Central Business District',
+    isCustom: false,
+  },
+  {
+    id: 'loc-office-techpark',
+    name: 'Office - Tech Park',
+    type: 'office',
+    aqi: 85,
+    address: 'IT Park Area',
+    isCustom: false,
+  },
+  {
+    id: 'loc-gym',
+    name: 'Gym/Fitness Center',
+    type: 'gym',
+    aqi: 80,
+    address: 'Indoor Sports Complex',
+    isCustom: false,
+  },
+  {
+    id: 'loc-metro-station',
+    name: 'Metro Station',
+    type: 'transit',
+    aqi: 120,
+    address: 'Public Transit',
+    isCustom: false,
+  },
+  {
+    id: 'loc-highway-commute',
+    name: 'Highway/Traffic Route',
+    type: 'transit',
+    aqi: 165,
+    address: 'Main Highway',
+    isCustom: false,
+  },
+  {
+    id: 'loc-park',
+    name: 'City Park',
+    type: 'outdoor',
+    aqi: 60,
+    address: 'Green Space',
+    isCustom: false,
+  },
+  {
+    id: 'loc-mall',
+    name: 'Shopping Mall',
+    type: 'shopping',
+    aqi: 55,
+    address: 'Indoor Shopping Center',
+    isCustom: false,
+  },
+  {
+    id: 'loc-restaurant-area',
+    name: 'Restaurant District',
+    type: 'restaurant',
+    aqi: 95,
+    address: 'Dining Area',
+    isCustom: false,
+  },
+  {
+    id: 'loc-industrial',
+    name: 'Industrial Area',
+    type: 'other',
+    aqi: 180,
+    address: 'Factory Zone',
+    isCustom: false,
+  },
+];
+
+export const LOCATION_TYPE_LABELS = {
+  home: 'Home',
+  office: 'Office',
+  gym: 'Gym',
+  transit: 'Transit',
+  outdoor: 'Outdoor',
+  restaurant: 'Restaurant',
+  shopping: 'Shopping',
+  other: 'Other',
+} as const;
+
+export const LOCATION_TYPE_ICONS = {
+  home: '🏠',
+  office: '🏢',
+  gym: '💪',
+  transit: '🚇',
+  outdoor: '🌳',
+  restaurant: '🍽️',
+  shopping: '🛍️',
+  other: '📍',
+} as const;
